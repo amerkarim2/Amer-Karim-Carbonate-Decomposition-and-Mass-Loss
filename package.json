@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-carbonate-decomposition-and-mass-loss",
+  "version": "1.0.0",
+  "description": "Carbonate decomposition in Arabic: the carbon dioxide lost on heating, the moles it means, the mass of carbonate it came from, and the purity of the sample",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["chemistry", "carbonate", "decomposition", "purity", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
